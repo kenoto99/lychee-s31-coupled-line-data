@@ -1,0 +1,15 @@
+{
+  "title": "Isolated-port (S31) sweeps of a coupled-line microstrip sensor loaded with lychee fruit: raw data",
+  "upload_type": "dataset",
+  "description": "Raw vector network analyzer sweeps (100 MHz to 1 GHz, 201 points) of the isolated-port response of a parallel coupled-line microstrip sensor loaded with ten NP.1 lychee fruit on Day 0, Day 7 and Day 14 of storage, with measurements of the unloaded sensor and a circuit simulation. See README.md.",
+  "creators": [
+    {"name": "Sonasang, Somchat", "affiliation": "Nakhon Phanom University"},
+    {"name": "Wongpatsa, Decha", "affiliation": "Nakhon Phanom University"},
+    {"name": "Saeng-On, Phatcharanat", "affiliation": "Nakhon Phanom University"},
+    {"name": "Angkawisittpan, Niwat", "affiliation": "Mahasarakham University"},
+    {"name": "Phanrattanachai, Kritphon", "affiliation": "Phetchabun Rajabhat University"},
+    {"name": "Phromloungsri, Ravee", "affiliation": "Udon Thani Rajabhat University"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["lychee", "microwave sensor", "coupled-line microstrip", "non-destructive", "storage time"]
+}
